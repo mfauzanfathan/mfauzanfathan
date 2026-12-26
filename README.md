@@ -58,7 +58,7 @@ flowchart LR
 
 | Project | What it does | Links |
 | --- | --- | --- |
-| 🛒 **VACANA SOLUTIONS** | IT Solutions | [Demo](https://vacana-website.vercel.app/)) · [Code](https://github.com/YOUR_USERNAME/REPO_1) |
+| 🛒 **VACANA SOLUTIONS** | IT Solutions | [Demo](https://vacana-website.vercel.app/) · [Code](https://github.com/YOUR_USERNAME/REPO_1) |
 | 📊 **ANEKA SARI UTAMA CATERING** | Catering Website| [Demo](https://anekasariutama-website.vercel.app/) · [Code](https://github.com/YOUR_USERNAME/REPO_2) |
 | ✍️ **WASTE LESS** | Education Food | [Demo](https://waste-less-sooty.vercel.app/id) · [Code](https://github.com/YOUR_USERNAME/REPO_3) |
 
