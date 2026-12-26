@@ -35,7 +35,7 @@ export default function AboutMe() {
 
 <div align="center">
 
-![Tech Stack](https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,js,html,css,git,github,vscode,vercel,figma)
+![Tech Stack](https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,js,html,css,git,github,vscode,vercel,stitch)
 
 </div>
 
