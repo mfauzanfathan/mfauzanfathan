@@ -41,9 +41,9 @@ const developer = {
 
 | Project | Description | Stack |
 | --- | --- | --- |
-| [Project One](https://github.com/YOUR_USERNAME/REPO_1) | Short description of the project | Next.js, TypeScript |
-| [Project Two](https://github.com/YOUR_USERNAME/REPO_2) | Short description of the project | React, Tailwind CSS |
-| [Project Three](https://github.com/YOUR_USERNAME/REPO_3) | Short description of the project | Next.js, Tailwind CSS |
+| [Project One](https://waste-less-sooty.vercel.app/id) | Short description of the project | Next.js, TypeScript |
+| [Project Two](https://vacana-website.vercel.app/) | Short description of the project | React, Tailwind CSS |
+| [Project Three](https://anekasariutama-website.vercel.app/) | Short description of the project | Next.js, Tailwind CSS |
 
 ## 📊 GitHub Stats
 
