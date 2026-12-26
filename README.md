@@ -1,6 +1,6 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=M_Fauzan_Fathan&fontSize=52&fontColor=ffffff&animation=fadeIn)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=M%20Fauzan%20Fathan&fontSize=52&fontColor=ffffff&animation=fadeIn)
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=520&lines=Frontend+Developer+%F0%9F%92%BB;Next.js+%2B+React+Enthusiast+%E2%9A%9B%EF%B8%8F;Turning+Ideas+into+Interfaces+%E2%9C%A8)](https://github.com/mfauzanfathan)
 
@@ -58,7 +58,7 @@ flowchart LR
 
 | Project | What it does | Links |
 | --- | --- | --- |
-| 🛒 **VACANA SOLUTIONS** | IT Solutions | [Demo]([https://DEMO_URL_1](https://vacana-website.vercel.app/)) · [Code](https://github.com/YOUR_USERNAME/REPO_1) |
+| 🛒 **VACANA SOLUTIONS** | IT Solutions | [Demo](https://vacana-website.vercel.app/)) · [Code](https://github.com/YOUR_USERNAME/REPO_1) |
 | 📊 **ANEKA SARI UTAMA CATERING** | Catering Website| [Demo](https://anekasariutama-website.vercel.app/) · [Code](https://github.com/YOUR_USERNAME/REPO_2) |
 | ✍️ **WASTE LESS** | Education Food | [Demo](https://waste-less-sooty.vercel.app/id) · [Code](https://github.com/YOUR_USERNAME/REPO_3) |
 
