@@ -60,14 +60,11 @@ flowchart LR
 | --- | --- | --- |
 | 🛒 **VACANA SOLUTIONS** | IT Solutions | [Demo]([https://DEMO_URL_1](https://vacana-website.vercel.app/)) · [Code](https://github.com/YOUR_USERNAME/REPO_1) |
 | 📊 **ANEKA SARI UTAMA CATERING** | Catering Website| [Demo](https://anekasariutama-website.vercel.app/) · [Code](https://github.com/YOUR_USERNAME/REPO_2) |
-| ✍️ **WASTE LESS** |  | [Demo](https://waste-less-sooty.vercel.app/id) · [Code](https://github.com/YOUR_USERNAME/REPO_3) |
+| ✍️ **WASTE LESS** | Education Food | [Demo](https://waste-less-sooty.vercel.app/id) · [Code](https://github.com/YOUR_USERNAME/REPO_3) |
 
 ## 📈 GitHub Activity
 
 <div align="center">
-
-![Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true)
-![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true)
 
 ![Streak](https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true)
 
