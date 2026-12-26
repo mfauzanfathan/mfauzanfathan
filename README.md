@@ -1,11 +1,11 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=YOUR_NAME&fontSize=52&fontColor=ffffff&animation=fadeIn)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=M_Fauzan_Fathan&fontSize=52&fontColor=ffffff&animation=fadeIn)
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=520&lines=Frontend+Developer+%F0%9F%92%BB;Next.js+%2B+React+Enthusiast+%E2%9A%9B%EF%B8%8F;Turning+Ideas+into+Interfaces+%E2%9C%A8)](https://github.com/mfauzanfathan)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white)]([https://linkedin.com/in/YOUR_LINKEDIN](https://www.linkedin.com/in/muhammad-fauzan-fathan/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white)]([https://YOUR_WEBSITE](https://portofolio-saya-bc6r.vercel.app/))
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/muhammad-fauzan-fathan/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://portofolio-saya-bc6r.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mhmmdfauzan19@gmail.com)
 
 </div>
@@ -58,9 +58,9 @@ flowchart LR
 
 | Project | What it does | Links |
 | --- | --- | --- |
-| 🛒 **PROJECT_ONE** | Short description and the problem it solves | [Demo](https://DEMO_URL_1) · [Code](https://github.com/YOUR_USERNAME/REPO_1) |
-| 📊 **PROJECT_TWO** | Short description and the problem it solves | [Demo](https://DEMO_URL_2) · [Code](https://github.com/YOUR_USERNAME/REPO_2) |
-| ✍️ **PROJECT_THREE** | Short description and the problem it solves | [Demo](https://DEMO_URL_3) · [Code](https://github.com/YOUR_USERNAME/REPO_3) |
+| 🛒 **VACANA SOLUTIONS** | IT Solutions | [Demo]([https://DEMO_URL_1](https://vacana-website.vercel.app/)) · [Code](https://github.com/YOUR_USERNAME/REPO_1) |
+| 📊 **ANEKA SARI UTAMA CATERING** | Catering Website| [Demo](https://anekasariutama-website.vercel.app/) · [Code](https://github.com/YOUR_USERNAME/REPO_2) |
+| ✍️ **WASTE LESS** |  | [Demo](https://waste-less-sooty.vercel.app/id) · [Code](https://github.com/YOUR_USERNAME/REPO_3) |
 
 ## 📈 GitHub Activity
 
